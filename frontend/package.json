@@ -123,5 +123,9 @@
     "libs/analytics/*",
     "libs/components/*",
     "libs/state/*"
-  ]
+  ],
+  "overrides": {
+    "axios": "^1.21.0",
+    "domutils": "^4.1.0"
+  }
 }
